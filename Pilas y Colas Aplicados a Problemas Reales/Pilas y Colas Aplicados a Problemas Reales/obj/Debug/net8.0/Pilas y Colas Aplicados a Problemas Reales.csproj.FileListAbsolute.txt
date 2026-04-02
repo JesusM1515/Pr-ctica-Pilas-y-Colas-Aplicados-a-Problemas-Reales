@@ -1,0 +1,14 @@
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\bin\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.exe
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\bin\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.deps.json
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\bin\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.runtimeconfig.json
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\bin\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.dll
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\bin\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.pdb
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.AssemblyInfoInputs.cache
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.AssemblyInfo.cs
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.csproj.CoreCompileInputs.cache
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.dll
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\refint\Pilas y Colas Aplicados a Problemas Reales.dll
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.pdb
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\Pilas y Colas Aplicados a Problemas Reales.genruntimeconfig.cache
+C:\Users\jesus\source\repos\Pilas y Colas Aplicados a Problemas Reales\Pilas y Colas Aplicados a Problemas Reales\obj\Debug\net8.0\ref\Pilas y Colas Aplicados a Problemas Reales.dll
